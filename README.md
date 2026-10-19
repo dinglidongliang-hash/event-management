@@ -2,16 +2,6 @@
 
 Development repository for event management services.
 
-## Live Demo
-
-A live demo of the project can be found via following links:
-- [admin panel](https://ut.johannesgge.de/admin/)
-- [calendar view](https://ut.johannesgge.de/ecal/calendar/)
-
-Login with: 
-- `ut-admin/ut-admin` as non-superuser admin.
-- `ut-user/ut-user` as non-admin user.
-
 
 ## Local-Docker-Dev-Setup
 (*) *only needed for local IDE*
